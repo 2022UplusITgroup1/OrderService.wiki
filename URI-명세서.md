@@ -8,10 +8,14 @@
 
 #### Parameter
 `
-phone_id  : 단말 id (int)
-plan_id : 요금제 id (int)
-할인유형 : 할인유형 (int)
-할부기간 : 할부기간 (int)
+| Paramter 명 | 설명                |
+| ----------- | ------------------- |
+| phone_id    | 단말 id             |
+| plan_id     | 요금제 id           |
+| 할인유형     | 할인유형            |
+| 할부기간     | 할부기간            |
+
+
 `
 
 
