@@ -6,7 +6,7 @@
 | GET    | /order/payment      | 주문 결제                          |
 
 
-####Parameter
+#### Parameter
 `
 phone_id  : 단말 id (int)
 plan_id : 요금제 id (int)
