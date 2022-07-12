@@ -1,4 +1,3 @@
-Welcome to the OrderService wiki!
 # Git commit Rule
 - [작업한 내용] [module] ( Fix , Add , Change/Modify , Delete/Remove , Rename )
     - Fix error / Fix indentation
